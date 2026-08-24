@@ -117,7 +117,7 @@ class BotParams:
         piece_values[6] = BASE_PIECE_VALUES[6]  # keep king fixed
 
         pst = {
-            pt: np.clip(arr + rng.normal(0, 5, size=64), -100, 100).astype(np.float32)
+            pt: (arr + rng.normal(0, 5, size=64)).astype(np.float32)
             for pt, arr in self.pst.items()
         }
 
