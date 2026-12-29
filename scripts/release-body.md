@@ -32,6 +32,11 @@
      - Click **Open** in the dialog that appears.
   4. You only need to do this once — subsequent launches work normally.
 
+  **If macOS says "Gladiator is damaged and can't be opened":** this is a Gatekeeper quarantine issue. Run this command in Terminal, then try opening the app again:
+  ```
+  xattr -cr /Applications/Gladiator.app
+  ```
+
 ---
 
 ### Auto-updater artifacts (not for manual install)
